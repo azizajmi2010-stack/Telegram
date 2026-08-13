@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Giveaway Manager",
+  "description": "منصة إدارة وسحب مسابقات التلغرام للمتابعين مع لوحة تحكم وسحب عشوائي ذكي ومزامنة حية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
